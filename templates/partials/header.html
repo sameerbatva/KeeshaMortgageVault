@@ -1,7 +1,8 @@
+{% load static %}
 <header>
   <nav class="navbar navbar-expand-lg navbar-dark bg-navy" aria-label="Main">
     <div class="container">
-      <a class="navbar-brand brand" href="{% url 'public:home' %}">Keesha Mortgage Vault</a>
+      <a class="navbar-brand brand" href="{% url 'public:home' %}"><img src="{% static 'img/logo.svg' %}" width="32" height="32" alt="" class="me-2">Keesha Mortgage Vault</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
               aria-controls="menu" aria-expanded="false" aria-label="Open menu">
         <span class="navbar-toggler-icon"></span>

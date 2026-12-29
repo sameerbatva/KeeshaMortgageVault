@@ -1,12 +1,16 @@
 {% extends "base.html" %}
+{% load static %}
 
 {% block content %}
 <section class="hero py-5">
-  <div class="container py-lg-4">
+  <div class="container py-lg-4 row mx-auto align-items-center">
+    <div class="col-lg-7">
     <h1>Mortgage advice, explained clearly</h1>
-    <p class="lead col-lg-7">Keesha Mortgage Vault helps you understand your mortgage choices, work out what you may be able to borrow and plan your next step.</p>
+    <p class="lead ">Keesha Mortgage Vault helps you understand your mortgage choices, work out what you may be able to borrow and plan your next step.</p>
     <a class="btn btn-gold me-2 mb-2" href="{% url 'public:consultation' %}">Book a consultation</a>
     <a class="btn btn-outline-navy mb-2" href="{% url 'public:calculator' %}">Estimate affordability</a>
+  </div>
+    <div class="col-lg-5 mt-4 mt-lg-0"><img src="{% static 'img/home.svg' %}" class="img-fluid" alt="Illustration of a house"></div>
   </div>
 </section>
 
@@ -30,5 +34,14 @@
       <p class="mb-0">Send us a question before you decide anything.</p>
     </a>
   </div>
+</section>
+
+<section class="container pb-5">
+  <h2 class="mb-4">Your next steps</h2>
+  <ol class="row g-4 ps-3">
+    <li class="col-md-4"><h3>Check your budget</h3><p>Use the calculator to get a rough borrowing figure.</p></li>
+    <li class="col-md-4"><h3>Talk it through</h3><p>Book a consultation and tell us about your plans.</p></li>
+    <li class="col-md-4"><h3>Choose with confidence</h3><p>Compare the options that suit your circumstances before you apply.</p></li>
+  </ol>
 </section>
 {% endblock %}
