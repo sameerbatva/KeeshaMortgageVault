@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Mortgage Options{% endblock %}
+{% block content %}
+<section class="container py-5">
+  <h1 class="mb-4">Mortgage options</h1>
+  <h3>Fixed rate</h3><p>The interest rate stays the same for an agreed period.</p>
+  <h3>Tracker</h3><p>The rate follows the Bank of England base rate, so payments can change.</p>
+  <h3>Standard variable rate</h3><p>The lender's own rate, which the lender can change.</p>
+  <h3>Offset</h3><p>Savings are set against the loan to reduce the interest charged.</p>
+  <a class="btn btn-gold mt-3" href="{% url 'public:consultation' %}">Book a consultation</a>
+</section>
+{% endblock %}

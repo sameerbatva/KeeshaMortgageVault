@@ -1,0 +1,18 @@
+{% load static %}<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Home{% endblock %} | Keesha Mortgage Vault</title>
+  <link rel="stylesheet" href="{% static 'vendor/bootstrap/bootstrap.min.css' %}">
+  <link rel="stylesheet" href="{% static 'css/site.css' %}">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <a class="visually-hidden-focusable p-2" href="#main">Skip to content</a>
+  {% include "partials/header.html" %}
+  <main id="main" class="flex-grow-1">{% block content %}{% endblock %}</main>
+  {% include "partials/footer.html" %}
+  <script src="{% static 'vendor/bootstrap/bootstrap.bundle.min.js' %}"></script>
+  <script src="{% static 'js/site.js' %}"></script>
+</body>
+</html>

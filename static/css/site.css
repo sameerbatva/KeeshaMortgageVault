@@ -1,0 +1,15 @@
+:root { --navy: #1B365D; --gold: #C5A059; }
+body { color: #1f2937; }
+h1, h2, h3, .brand { font-family: Georgia, "Times New Roman", serif; color: var(--navy); }
+h3 { font-size: 1.25rem; }
+.bg-navy { background: var(--navy); }
+.bg-navy .brand { color: #fff; }
+.nav-link.active { border-bottom: 2px solid var(--gold); }
+.hero { background: #eef2f7; border-bottom: 4px solid var(--gold); }
+.btn-gold { background: var(--gold); color: #111827; font-weight: 600; }
+.btn-gold:hover { background: #b38d45; color: #111827; }
+.btn-outline-navy { border: 1px solid var(--navy); color: var(--navy); }
+.btn-outline-navy:hover { background: var(--navy); color: #fff; }
+.services a { border-left: 4px solid var(--gold); }
+.narrow { max-width: 40rem; }
+.form-fields input, .form-fields textarea { display: block; width: 100%; padding: .5rem; border: 1px solid #9ca3af; border-radius: 6px; }

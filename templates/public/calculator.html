@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Affordability Calculator{% endblock %}
+{% block content %}
+<section class="container py-5 narrow">
+  <h1 class="mb-4">Affordability calculator</h1>
+  <form method="get" class="form-fields">
+    {{ form.as_p }}
+    <button class="btn btn-gold">Calculate</button>
+  </form>
+  {% if result %}
+  <div class="alert alert-info mt-4">
+    <p class="mb-1">Estimated borrowing: <strong>£{{ result.loan }}</strong></p>
+    <p class="mb-0">Estimated property price: <strong>£{{ result.price }}</strong></p>
+  </div>
+  {% endif %}
+  <p class="small mt-3">This is a rough guide using 4.5 times income. It is not a mortgage offer. Lenders assess each application differently.</p>
+</section>
+{% endblock %}

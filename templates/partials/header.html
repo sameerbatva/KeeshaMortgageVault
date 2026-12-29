@@ -1,0 +1,22 @@
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-navy" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand brand" href="{% url 'public:home' %}">Keesha Mortgage Vault</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+              aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        {% with page=request.resolver_match.url_name %}
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link {% if page == 'home' %}active{% endif %}" href="{% url 'public:home' %}">Home</a></li>
+          <li class="nav-item"><a class="nav-link {% if page == 'options' %}active{% endif %}" href="{% url 'public:options' %}">Mortgage Options</a></li>
+          <li class="nav-item"><a class="nav-link {% if page == 'calculator' %}active{% endif %}" href="{% url 'public:calculator' %}">Affordability Calculator</a></li>
+          <li class="nav-item"><a class="nav-link {% if page == 'consultation' %}active{% endif %}" href="{% url 'public:consultation' %}">Book a Consultation</a></li>
+          <li class="nav-item"><a class="nav-link {% if page == 'contact' %}active{% endif %}" href="{% url 'public:contact' %}">Contact</a></li>
+        </ul>
+        {% endwith %}
+      </div>
+    </div>
+  </nav>
+</header>
